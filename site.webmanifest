@@ -1,0 +1,14 @@
+{
+  "name": "YATHARTHA.",
+  "short_name": "YATHARTHA.",
+  "description": "Yathartha Ambhore, cybersecurity and software, Pune",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#04071a",
+  "theme_color": "#050817",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

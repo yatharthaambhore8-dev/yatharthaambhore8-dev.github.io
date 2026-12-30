@@ -1,0 +1,1 @@
+var e={certificates:`a3869d1f`,city:`e96478fc`,film:`4d66bee3`,geo:`48456f38`,heroes:`e0524d35`,lane:`22e16a65`,me:`4fff4d40`,models:`a45c46ea`,og:`d25db5f4`,resume:`185fbabc`,room:`58e31126`,shots:`04935ceb`,sky:`ae9c5166`},t=t=>{let n=e[t.split(`/`)[1]];return n?`${t}?v=${n}`:t};export{t};

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /forms.html
+
+Sitemap: https://yatharthaambhore8-dev.github.io/sitemap.xml
